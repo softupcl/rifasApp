@@ -44,11 +44,5 @@ next-env.d.ts
 # Supabase local
 .supabase
 
-# Docker (no incluir en app)
-.dockerignore
-Dockerfile
-docker-compose.yml
-nginx
-
 # OpenCode
 .opencode/opencode.json
